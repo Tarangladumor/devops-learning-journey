@@ -25,8 +25,8 @@ I use the public `nginx` image so anyone can reproduce this without private imag
 |---|------|----------------------|--------|
 | 1 | Run a bare Pod, then delete it | Nothing brings it back | ✅ |
 | 2 | Deployment with 3 replicas, delete one pod | A new pod starts automatically | ✅ |
-| 3 | Rolling update, a bad image, then rollback | Old pods keep running while new ones fail; `rollout undo` restores | ⬜ |
-| 4 | Service in front of the pods | The Service address stays stable while pod IPs change | ⬜ |
+| 3 | Rolling update, a bad image, then rollback | Old pods keep running while new ones fail; `rollout undo` restores | ✅ |
+| 4 | Service in front of the pods | The Service address stays stable while pod IPs change | ✅ |
 
 ## Files
 
